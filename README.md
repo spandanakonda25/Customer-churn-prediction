@@ -1,1 +1,1 @@
-# Customer-churn-prediction
+# customer-churn-prediction
